@@ -116,3 +116,6 @@ sources:
 
     - name: Morluto
       url: https://morluto.bearblog.dev/feed/?type=rss
+
+    - name: Tideways
+      url: https://tideways.com/feed
