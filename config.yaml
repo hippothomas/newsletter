@@ -119,3 +119,6 @@ sources:
 
     - name: Tideways
       url: https://tideways.com/feed
+
+    - name: Loïc Faugeron
+      url: https://gnugat.github.io/feed/atom.xml
